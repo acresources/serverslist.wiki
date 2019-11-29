@@ -1,3 +1,5 @@
+# Step by step guide to adding your server
+
 ### 1. Create your github.com account, and log in to github.com
 
 ### 2. Fork the repository
