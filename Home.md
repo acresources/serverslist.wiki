@@ -13,7 +13,7 @@
 * Toward the top right of the file, click the "Pencil" icon to "Edit this file"
 
 ### 4. Add your server to the edit window.
-* Using the documentation described here: https://github.com/acresources/serverslist, add your server to the list
+* Using the documentation described here: https://github.com/acresources/serverslist, add your server to the bottom of the list just before the `</ArrayOfServerItem>` tag
 * In the "Commit changes" section, be sure to select "Create a **new branch** for this commit..."
 * Click the green "Propose file change" button.
 * You do not need to "Create pull request" on the following page.
